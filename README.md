@@ -119,6 +119,6 @@ Laser-Security-Alarm-System/
 - Arduino official website: https://www.arduino.cc/
 - Circuit Digest – Arduino Laser Security Alarm: https://circuitdigest.com/microcontroller-projects/arduino-laser-security-alarm
 - Electronics Hub – Laser Security System Project: https://www.electronicshub.org/laser-security-system-project/
-- Laser-report.pdf - [Download Project Report (PDF)](https://github.com/majayraju/Laser-Security-alarm-arduino/raw/refs/heads/main/laser-report.pdf)
+- Laser-report.pdf - [Download Project Report (PDF)](https://github.com/majayraju/Laser-Security-alarm-arduino/raw/refs/heads/main/laser report.pdf)
 ---
 **Developed as an ECE mini project (BEC586) at Rajiv Gandhi Institute of Technology, Bengaluru.**
